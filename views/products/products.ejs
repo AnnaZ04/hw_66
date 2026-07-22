@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= pageTitle %></title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <h1><%= pageTitle %></h1>
+      <p>Data loaded from MongoDB Atlas</p>
+    </section>
+
+    <section class="card-grid">
+      <% if (products.length === 0) { %>
+        <article class="card">
+          <h2>No products found</h2>
+          <p>Add documents to your MongoDB collection to display them here.</p>
+        </article>
+      <% } %>
+
+      <% products.forEach((product) => { %>
+        <article class="card">
+          <h2><%= product.name %></h2>
+          <p><%= product.description %></p>
+          <p><strong>Price:</strong> $<%= product.price %></p>
+        </article>
+      <% }) %>
+    </section>
+  </main>
+</body>
+</html>

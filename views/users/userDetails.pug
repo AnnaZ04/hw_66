@@ -1,0 +1,22 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="icon", href="/favicon.ico")
+    link(rel="stylesheet", href="/css/styles.css")
+  body
+    main.page
+      section.hero
+        h1= user.name
+        p User details rendered with PUG
+
+      section.details
+        p
+          strong ID:
+          |  #{user.id}
+        p
+          strong Email:
+          |  #{user.email}
+        a.button(href="/users") Back to users

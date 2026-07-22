@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= pageTitle %></title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <h1><%= article.title %></h1>
+      <p>Article details rendered with EJS</p>
+    </section>
+
+    <section class="details">
+      <p><strong>ID:</strong> <%= article.id %></p>
+      <p><strong>Description:</strong> <%= article.description %></p>
+      <a class="button" href="/articles">Back to articles</a>
+    </section>
+  </main>
+</body>
+</html>

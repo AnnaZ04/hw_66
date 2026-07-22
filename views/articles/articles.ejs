@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= pageTitle %></title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <h1><%= pageTitle %></h1>
+      <p>Article list rendered with EJS</p>
+    </section>
+
+    <section class="card-grid">
+      <% articles.forEach((article) => { %>
+        <article class="card">
+          <h2><%= article.title %></h2>
+          <p><%= article.description %></p>
+          <a class="button" href="/articles/<%= article.id %>">View details</a>
+        </article>
+      <% }) %>
+    </section>
+  </main>
+</body>
+</html>
